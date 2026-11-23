@@ -21,9 +21,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]&amp;[makelist.param6]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres><![CDATA[(?i)(?s)logo="(h[^"]+)[^,]*,(.NFL[^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^&|\s]+).([^\s]+)]]></expres>
+<expres><![CDATA[(?i)(?s)tvg-name="\[NFL.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)]]></expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -40,9 +40,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)logo="(h[^"]+)[^,]*,(.NCAA[F| ][^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[NCAA.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -59,9 +59,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres><![CDATA[(?i)(?s)logo="(h[^"]+)[^,]*,(.NCAA [M|B][^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^&|\s]+)\s([^\n]*)]]></expres>
+<expres><![CDATA[(?i)(?s)tvg-name="\[NCAA.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)]]></expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -78,9 +78,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)logo="(h[^"]+)[^,]*,(.NBA[^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[NBA.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -97,9 +97,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)logo="(h[^"]+)[^,]*,(.MLB[^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[MLB.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -116,9 +116,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)logo="(h[^"]+)[^,]*,(.Golf[^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[Golf.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -135,9 +135,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)logo="(h[^"]+)[^,]*,(.NHL[^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[NHL.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -154,9 +154,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)tvg-id="PPV.*?logo="(h[^"]+)[^,]*,([^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-name="\[PPV.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -297,10 +297,10 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]&amp;referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)tvg-id=".*?logo="(h[^"]+)[^,]*,.([^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
-<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
+<expres>(?i)(?s)tvg-name="\[.*?tvg-id=".*?logo="(h[^"]+)[^,]*,([^\n]+)\n([^\s]*)</expres>
+<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/kodi.m3u8</page>
 </regex>
 </item>
 
@@ -315,9 +315,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)tvg-id="soccer.*?logo="(h[^"]+)[^,]*,([^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-id="Soccer.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
@@ -334,9 +334,9 @@
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
 <fanart></fanart>
-<link>[makelist.param5]|referer=[makelist.param3]&amp;agent=[makelist.param4]</link>
+<link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)tvg-id="tennis.*?logo="(h[^"]+)[^,]*,([^\n]+)\n[^=]+=([^\n]+)\n[^=]+=([^\n]+)\n([^\s]+)</expres>
+<expres>(?i)(?s)tvg-id="Tennis.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
