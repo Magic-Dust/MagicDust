@@ -1,17 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<items>
 
-<items_info>
+<channels>
+<channels_info>
 <title>MagicDust Sports IPTV Lists</title>
-<genre></genre>
-<description></description>
+<genre>Sports</genre>
+<description>Sports Scrapers</description>
 <thumbnail>https://github.com/Magic-Dust/MagicDust/blob/master/icon.png?raw=true</thumbnail>
 <fanart>https://github.com/Magic-Dust/MagicDust/blob/master/fanart.jpg?raw=true</fanart>
-</items_info>
+<date>11.30.2026</date>
+<credits>doms9,BuddyChewChew</credits>
+</channels_info>
+
+<channel>
+<name>NFL</name>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/nfl.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nfl_fanart.jpg</fanart>
+<items>
 
 <item>
-<title>NFL</title>
-<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/nfl.png</thumbnail>
+<title>NFL [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nfl_fanart.jpg</fanart>
 <info>National Football League</info>
 <link>$doregex[makelist]</link>
@@ -20,17 +28,45 @@
 <listrepeat><![CDATA[
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
-<fanart></fanart>
 <link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres><![CDATA[(?i)(?s)tvg-name="\[NFL.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)]]></expres>
+<expres>(?i)(?s)tvg-id="NFL.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]+)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
 
 <item>
-<title>NCAAF</title>
+<title>NFL [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nfl_fanart.jpg</fanart>
+<info>National Football League</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NFL([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>NCAAF</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/ncaa.png</thumbnail>
+<fanart>https://www.si.com/.image/t_share/MTY4MTI4MzgyNzA5NDA5MTUy/notre-dame-fieldjpg.jpg</fanart>
+<items>
+
+<item>
+<title>NCAAF [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>https://www.si.com/.image/t_share/MTY4MTI4MzgyNzA5NDA5MTUy/notre-dame-fieldjpg.jpg</fanart>
 <info>National Collegiate Athletic Association Football</info>
 <link>$doregex[makelist]</link>
@@ -39,17 +75,45 @@
 <listrepeat><![CDATA[
 <title>[COLOR=orange][makelist.param2][/COLOR]</title>
 <thumbnail>[makelist.param1]</thumbnail>
-<fanart></fanart>
 <link>[makelist.param3]</link>
 ]]></listrepeat>
-<expres>(?i)(?s)tvg-name="\[NCAA.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
+<expres>(?i)(?s)tvg-name="\[NCAA.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]+)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
 </regex>
 </item>
 
 <item>
-<title>NCAAB</title>
+<title>NCAAF [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.si.com/.image/t_share/MTY4MTI4MzgyNzA5NDA5MTUy/notre-dame-fieldjpg.jpg</fanart>
+<info>National Collegiate Athletic Association Football</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NCAAF([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>NCAAB</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/ncaab.png</thumbnail>
+<fanart>https://www.sportsmediawatch.com/wp-content/uploads/2025/01/dal24030220205_pur_vs_gra.jpg</fanart>
+<items>
+
+<item>
+<title>NCAAB [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>https://www.sportsmediawatch.com/wp-content/uploads/2025/01/dal24030220205_pur_vs_gra.jpg</fanart>
 <info>National Collegiate Athletic Association Basketball</info>
 <link>$doregex[makelist]</link>
@@ -67,8 +131,56 @@
 </item>
 
 <item>
-<title>NBA</title>
+<title>NCAAB [COLOR=orange]rocket[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.sportsmediawatch.com/wp-content/uploads/2025/01/dal24030220205_pur_vs_gra.jpg</fanart>
+<info>National Collegiate Athletic Association Basketball</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),(NCAAB[^\n]+)\n(htt[^\s]+)</expres>
+<page>https://s.rocketdns.info/get.php?username=39619456&amp;password=57108545&amp;type=m3u</page>
+</regex>
+</item>
+
+<item>
+<title>NCAAB [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.sportsmediawatch.com/wp-content/uploads/2025/01/dal24030220205_pur_vs_gra.jpg</fanart>
+<info>National Collegiate Athletic Association Basketball</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NCAAB([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>NBA</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/nba.png</thumbnail>
+<fanart>https://cdn.nba.com/teams/uploads/sites/1610612738/2024/06/GettyImages-2155741231.jpg</fanart>
+<items>
+
+<item>
+<title>NBA [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>https://cdn.nba.com/teams/uploads/sites/1610612738/2024/06/GettyImages-2155741231.jpg</fanart>
 <info>National Basketball Association</info>
 <link>$doregex[makelist]</link>
@@ -86,8 +198,37 @@
 </item>
 
 <item>
-<title>MLB</title>
+<title>NBA [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://cdn.nba.com/teams/uploads/sites/1610612738/2024/06/GettyImages-2155741231.jpg</fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NCAAB([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>MLB</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/mlb.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/mlb_fanart.jpg</fanart>
+<items>
+
+<item>
+<title>MLB [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/mlb_fanart.jpg</fanart>
 <info>Major League Baseball</info>
 <link>$doregex[makelist]</link>
@@ -105,8 +246,37 @@
 </item>
 
 <item>
-<title>Golf</title>
+<title>MLB [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/mlb_fanart.jpg</fanart>
+<info>Major League Baseball</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NCAAB([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>Golf</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/pga.png</thumbnail>
+<fanart>https://photo-assets.masters.com/images/pics/large/h_12ANGC2026.jpg</fanart>
+<items>
+
+<item>
+<title>Golf [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>https://photo-assets.masters.com/images/pics/large/h_12ANGC2026.jpg</fanart>
 <info>Professional Golfers Association</info>
 <link>$doregex[makelist]</link>
@@ -124,8 +294,37 @@
 </item>
 
 <item>
-<title>NHL</title>
+<title>Golf [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://photo-assets.masters.com/images/pics/large/h_12ANGC2026.jpg</fanart>
+<info>Professional Golfers Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - PGA([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>NHL</name>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/nhl.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nhl_fanart.jpg</fanart>
+<items>
+
+<item>
+<title>NHL [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nhl_fanart.jpg</fanart>
 <info>National Hockey League</info>
 <link>$doregex[makelist]</link>
@@ -143,8 +342,121 @@
 </item>
 
 <item>
-<title>PPV</title>
+<title>NHL [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nhl_fanart.jpg</fanart>
+<info>National Hockey League</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - NHL([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>Soccer</name>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/fifa.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/fifa_fanart.jpg</fanart>
+<items>
+
+<item>
+<title>Soccer [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/fifa_fanart.jpg</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param2][/COLOR]</title>
+<thumbnail>[makelist.param1]</thumbnail>
+<fanart></fanart>
+<link>[makelist.param3]</link>
+]]></listrepeat>
+<expres>(?i)(?s)tvg-id="Soccer.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
+<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>Tennis</name>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/tennis.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/tennis_fanart.jpg</fanart>
+<items>
+
+<item>
+<title>Tennis [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/tennis_fanart.jpg</fanart>
+<info>Association of Tennis Professionals</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param2][/COLOR]</title>
+<thumbnail>[makelist.param1]</thumbnail>
+<fanart></fanart>
+<link>[makelist.param3]</link>
+]]></listrepeat>
+<expres>(?i)(?s)tvg-id="Tennis.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
+<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>WNBA</name>
+<thumbnail>https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/wnba-league-pass-us.png?raw=true</thumbnail>
+<fanart>https://a.espncdn.com/photo/2019/0408/r526103_1296x729_16-9.png</fanart>
+<items>
+
+<item>
+<title>WNBA [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://a.espncdn.com/photo/2019/0408/r526103_1296x729_16-9.png</fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - WNBA([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>PPV</name>
 <thumbnail>https://logodix.com/logo/2188744.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/wwe_raw_fanart.jpg</fanart>
+<items>
+
+<item>
+<title>PPV [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/wwe_raw_fanart.jpg</fanart>
 <info>Pay-Per-View</info>
 <link>$doregex[makelist]</link>
@@ -162,8 +474,37 @@
 </item>
 
 <item>
-<title>ESPN+</title>
+<title>PPV [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/wwe_raw_fanart.jpg</fanart>
+<info>Pay-Per-View</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),PPV([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>ESPN+</name>
 <thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-plus-us.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
+<items>
+
+<item>
+<title>ESPN+ [COLOR=orange]primevip[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -172,7 +513,7 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
 <expres>(?i)(?s),US (\(ESPN+[^\n]+)\n(htt[^\s]+)</expres>
 <page>https://primevip.day:443/get.php?username=Mary&amp;password=Johnson&amp;type=m3u</page>
@@ -180,8 +521,8 @@
 </item>
 
 <item>
-<title>ESPN+ backup</title>
-<thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-plus-us.png</thumbnail>
+<title>ESPN+ [COLOR=orange]rocket[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -190,15 +531,43 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
 <expres>(?i)(?s),US (\(ESPN+[^\n]+)\n(htt[^\s]+)</expres>
 <page>https://s.rocketdns.info/get.php?username=39619456&amp;password=57108545&amp;type=m3u</page></regex>
 </item>
 
 <item>
-<title>flosports</title>
+<title>ESPN+ [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - ESPN+([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>flosports</name>
 <thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/misc/media/flosports.png</thumbnail>
+<fanart>https://www.advanced-television.com/wp-content/uploads/2025/09/FloSports-logo.png</fanart>
+<items>
+
+<item>
+<title>flosports [COLOR=orange]primevip[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://www.advanced-television.com/wp-content/uploads/2025/09/FloSports-logo.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -207,7 +576,7 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
 <expres>(?i)(?s),(\(FLSP[^\n]+)\n(htt[^\s]+)</expres>
 <page>https://primevip.day:443/get.php?username=Mary&amp;password=Johnson&amp;type=m3u</page>
@@ -215,8 +584,8 @@
 </item>
 
 <item>
-<title>flosports backup</title>
-<thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/misc/media/flosports.png</thumbnail>
+<title>flosports [COLOR=orange]rocket[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://www.advanced-television.com/wp-content/uploads/2025/09/FloSports-logo.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -225,7 +594,7 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
 <expres>(?i)(?s),(\(FLSP[^\n]+)\n(htt[^\s]+)</expres>
 <page>https://s.rocketdns.info/get.php?username=39619456&amp;password=57108545&amp;type=m3u</page>
@@ -233,8 +602,36 @@
 </item>
 
 <item>
-<title>Peacock</title>
+<title>flosports [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.advanced-television.com/wp-content/uploads/2025/09/FloSports-logo.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - FLO([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>Peacock</name>
 <thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/misc/media/peacock.png</thumbnail>
+<fanart>https://www.peacocktv.com/dam/growth/assets/gift-cards/gift-card-refresh.png</fanart>
+<items>
+
+<item>
+<title>Peacock [COLOR=orange]primevip[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://www.peacocktv.com/dam/growth/assets/gift-cards/gift-card-refresh.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -243,7 +640,7 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
 <expres>(?i)(?s),(Peacock[^\n]+)\n(htt[^\s]+)</expres>
 <page>https://primevip.day:443/get.php?username=Mary&amp;password=Johnson&amp;type=m3u</page>
@@ -251,8 +648,8 @@
 </item>
 
 <item>
-<title>Peacock backup</title>
-<thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/misc/media/peacock.png</thumbnail>
+<title>Peacock [COLOR=orange]rocket[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://www.peacocktv.com/dam/growth/assets/gift-cards/gift-card-refresh.png</fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -261,15 +658,130 @@
 <title>[COLOR=orange][makelist.param1][/COLOR]</title>
 <thumbnail></thumbnail>
 <fanart></fanart>
-<link>[makelist.param2]</link>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
 ]]></listrepeat>
-<expres>(?i)(?s),US (\(Peacock[^\n]+)\n(htt[^\s]+)</expres>
-<page>https://s.rocketdns.info/get.php?username=39619456&amp;password=57108545&amp;type=m3u</page>
+<expres>(?i)(?s),(Peacock[^\n]+)\n(htt[^\s]+)</expres>
+<page>https://primevip.day:443/get.php?username=Mary&amp;password=Johnson&amp;type=m3u</page>
 </regex>
 </item>
 
 <item>
-<title>Live Events Buddy</title>
+<title>Peacock [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.peacocktv.com/dam/growth/assets/gift-cards/gift-card-refresh.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - PEACOCK([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>BTN+</name>
+<thumbnail>https://i0.wp.com/iawrestle.com/wp-content/uploads/2017/10/btn-flo.jpg</thumbnail>
+<fanart></fanart>
+<items>
+
+<item>
+<title>BTN+ [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - BTN+([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>TSN+</name>
+<thumbnail>https://www.collegehockeyinc.com/wp/wp-content/uploads/2026/03/20260310-tsn-1536x864.jpg</thumbnail>
+<fanart></fanart>
+<items>
+
+<item>
+<title>TSN+ [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US - TSN+([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>PRIME</name>
+<thumbnail>https://pbs.twimg.com/profile_images/2056799866433499137/B5dxXO82_400x400.jpg</thumbnail>
+<fanart>https://github.com/tv-logo/tv-logos/blob/main/misc/media/prime-video-hz.png?raw=true</fanart>
+<items>
+
+<item>
+<title>PRIME [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>PRIME Dports</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>plugin://plugin.video.f4mTester/?url=[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),CA - PRIME([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://vca.easy747.com:80/get.php?username=2359A44613D5&amp;password=29B294FCDFB3&amp;type=m3u</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
+<name>Live Events</name>
+<thumbnail>https://raw.githubusercontent.com/BuddyChewChew/sports/refs/heads/main/sports%20logos/ppv2.png</thumbnail>
+<fanart></fanart>
+<items>
+
+<item>
+<title>Live Events [COLOR=orange]buddy[/COLOR]</title>
 <thumbnail>https://raw.githubusercontent.com/BuddyChewChew/sports/refs/heads/main/sports%20logos/ppv2.png</thumbnail>
 <fanart></fanart>
 <link>$doregex[makelist]</link>
@@ -287,8 +799,8 @@
 </item>
 
 <item>
-<title>Live Events Dom</title>
-<thumbnail>https://cdn-radiotime-logos.tunein.com/s87085g.png</thumbnail>
+<title>Live Events [COLOR=orange]doms[/COLOR]</title>
+<thumbnail>https://avatars.githubusercontent.com/u/96013514?v=4</thumbnail>
 <fanart></fanart>
 <link>$doregex[makelist]</link>
 <regex>
@@ -305,44 +817,7 @@
 </item>
 
 <item>
-<title>Soccer</title>
-<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/fifa.png</thumbnail>
-<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/fifa_fanart.jpg</fanart>
-<link>$doregex[makelist]</link>
-<regex>
-<name>makelist</name>
-<listrepeat><![CDATA[
-<title>[COLOR=orange][makelist.param2][/COLOR]</title>
-<thumbnail>[makelist.param1]</thumbnail>
-<fanart></fanart>
-<link>[makelist.param3]</link>
-]]></listrepeat>
-<expres>(?i)(?s)tvg-id="Soccer.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
-<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
-</regex>
-</item>
-
-<item>
-<title>Tennis</title>
-<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/tennis.png</thumbnail>
-<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/tennis_fanart.jpg</fanart>
-<info>Association of Tennis Professionals</info>
-<link>$doregex[makelist]</link>
-<regex>
-<name>makelist</name>
-<listrepeat><![CDATA[
-<title>[COLOR=orange][makelist.param2][/COLOR]</title>
-<thumbnail>[makelist.param1]</thumbnail>
-<fanart></fanart>
-<link>[makelist.param3]</link>
-]]></listrepeat>
-<expres>(?i)(?s)tvg-id="Tennis.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
-<page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
-</regex>
-</item>
-
-<item>
-<title>Sports Channels</title>
+<title>Sports Channels [COLOR=orange]mystic[/COLOR]</title>
 <thumbnail>https://cdn1.plesk.com/wp-content/uploads/2016/10/27013456/weblink-logo_200_400px.png</thumbnail>
 <fanart></fanart>
 <link>$doregex[makelist]</link>
@@ -360,3 +835,5 @@
 </item>
 
 </items>
+</channel>
+</channels>
