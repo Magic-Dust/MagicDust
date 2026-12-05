@@ -36,6 +36,26 @@
 </item>
 
 <item>
+<title>NFL [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nfl_fanart.jpg</fanart>
+<info>National Football League</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),NFL ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
 <title>NFL [COLOR=orange]vca[/COLOR]</title>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nfl_fanart.jpg</fanart>
@@ -236,6 +256,26 @@
 </item>
 
 <item>
+<title>NBA [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://cdn.nba.com/teams/uploads/sites/1610612738/2024/06/GettyImages-2155741231.jpg</fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),NBA: ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
 <title>NBA [COLOR=orange]vca[/COLOR]</title>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://cdn.nba.com/teams/uploads/sites/1610612738/2024/06/GettyImages-2155741231.jpg</fanart>
@@ -280,6 +320,26 @@
 ]]></listrepeat>
 <expres>(?i)(?s)tvg-name="\[MLB.*?logo="(h[^"]+)"[^,]*,([^\n]*)\n([^\s]*)</expres>
 <page>https://raw.githubusercontent.com/doms9/iptv/refs/heads/default/M3U8/events.m3u8</page>
+</regex>
+</item>
+
+<item>
+<title>MLB [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/mlb_fanart.jpg</fanart>
+<info>Major League Baseball</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),MLB ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
 </regex>
 </item>
 
@@ -380,6 +440,26 @@
 </item>
 
 <item>
+<title>NHL [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nhl_fanart.jpg</fanart>
+<info>National Hockey League</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),NHL ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
 <title>NHL [COLOR=orange]vca[/COLOR]</title>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/nhl_fanart.jpg</fanart>
@@ -464,6 +544,26 @@
 <items>
 
 <item>
+<title>WNBA [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://a.espncdn.com/photo/2019/0408/r526103_1296x729_16-9.png</fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),WNBA([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
 <title>WNBA [COLOR=orange]vca[/COLOR]</title>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>https://a.espncdn.com/photo/2019/0408/r526103_1296x729_16-9.png</fanart>
@@ -512,6 +612,26 @@
 </item>
 
 <item>
+<title>PPV [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/wwe_raw_fanart.jpg</fanart>
+<info>Pay-Per-View</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),EVENTS ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
 <title>PPV [COLOR=orange]vca[/COLOR]</title>
 <thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/wwe_raw_fanart.jpg</fanart>
@@ -539,6 +659,25 @@
 <thumbnail>https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/espn-plus-us.png</thumbnail>
 <fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
 <items>
+
+<item>
+<title>ESPN+ [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),ESPN+ ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
 
 <item>
 <title>ESPN+ [COLOR=orange]primevip[/COLOR]</title>
@@ -798,10 +937,59 @@
 </channel>
 
 <channel>
+<name>ACC extra / SEC+</name>
+<thumbnail>https://www.zagsblog.com/wp-content/uploads/2022/11/ACC-1536x618.jpg</thumbnail>
+<fanart>https://cdn.appleosophy.com/cdn-cgi/image/width=832,format=auto,quality=82/2019/08/ACC-NX-logo-832x441.jpg</fanart>
+<items>
+
+<item>
+<title>ACC extra / SEC+ [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://cdn.appleosophy.com/cdn-cgi/image/width=832,format=auto,quality=82/2019/08/ACC-NX-logo-832x441.jpg</fanart>
+<info>Pay-Per-View</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),SEC+ / ACC extra([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+</items>
+</channel>
+
+<channel>
 <name>BTN+</name>
 <thumbnail>https://i0.wp.com/iawrestle.com/wp-content/uploads/2017/10/btn-flo.jpg</thumbnail>
 <fanart></fanart>
 <items>
+
+<item>
+<title>BTN+ [COLOR=orange]primep2[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>National Basketball Association</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),BIG10+ ([^\n]+)\n(htt[^\s]+)
+</expres>
+<page>http://primep2.tv:826/get.php?username=SourPatchKid&amp;password=nlnE4DVQUs&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
 
 <item>
 <title>BTN+ [COLOR=orange]vca[/COLOR]</title>
