@@ -170,6 +170,8 @@ https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.st
 https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
 #EXTINF:-1 tvg-id="Weather.Nation.TV.HD.us2" tvg-name="WeatherNation" tvg-logo="https://www.vhv.rs/dpng/d/613-6139189_weather-nation-logo-png-transparent-png.png" group-title="Weather", Weather Nation [COLOR magenta]MD[/COLOR]
 https://cdn.igocast.com/channel6_hls/channel6_master.m3u8
+
+
 #EXTINF:-1 tvg-id="WEATHER.dummy.us" tvg-name="" tvg-logo="https://yt3.googleusercontent.com/dGsEKoSzUKdZsshyy65iz7PXenfVIR5VcqBWldauYq6dDxPU4cBXVkEW8ThgzE3WaQZO25y79Q=s160-c-k-c0x00ffffff-no-rj" group-title="Weather", Tropical Weather [COLOR magenta]MD[/COLOR]
 plugin://plugin.video.live.streamspro/?url=https%3A%2F%2Fwww.youtube.com%2F%2Fwatch%3Fv%3D%24doregex%5BgetUrl%5D%26mode%3D19&mode=17&regexs=%7B%27getUrl%27%3A%20%7B%27name%27%3A%20%27getUrl%27%2C%20%27expres%27%3A%20%27videoId%22%3A%22%28%5B%5E%22%5D%2A%29%27%2C%20%27page%27%3A%20%27https%3A//www.youtube.com/c/%40MrWeatherman/featured%27%2C%20%27cookiejar%27%3A%20%27%27%7D%7D
 #EXTINF:-1 tvg-id="WEATHER.dummy.us" tvg-name="WPDEDT4" tvg-logo="https://play-lh.googleusercontent.com/RXXx5R-ZU9c5y1mP2SZwneTV-f3i_Vj6-_2lsZHhaHX6lXIxSJHBgstVxSyWdMHe3g" group-title="Weather", WPDE [COLOR magenta]MD[/COLOR]
@@ -328,7 +330,8 @@ plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBD300012YC&_is_live=1&_nore
 plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBD3000133M&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400015F5_20260303T094214SQUARE.png|user-agent=okhttp/4.9.3" group-title="Vevo" radio="true", 2K
 plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBB4400015F5&_is_live=1&_noresume=.pvr
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD120002431_20260303T094211SQUARE.png|user-agent=okhttp/4.9.3" group-title="Vevo" radio="true", 2010s plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBD120002431&_is_live=1&_noresume=.pvr
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD120002431_20260303T094211SQUARE.png|user-agent=okhttp/4.9.3" group-title="Vevo" radio="true", 2010s
+plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBD120002431&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000145P_20260421T141843SQUARE.png|user-agent=okhttp/4.9.3" group-title="Vevo" radio="true", Rock
 plugin://slyguy.samsung.tv.plus/?_=play&_play=1&id=USBD3000145P&_is_live=1&_noresume=.pvr
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600002EK_20260303T094219SQUARE.png|user-agent=okhttp/4.9.3" group-title="Vevo" radio="true", Hip-Hop
@@ -359,7 +362,8 @@ plugin://plugin.audio.tuneinradio/?path=tune&id=s50899&name=The+CHRISTMAS+CHANNE
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s117270/images/logoq.png?t=637411653890000000" group-title="tunein" radio="true", Christmas FM
 plugin://plugin.audio.tuneinradio/?path=tune&id=s117270&name=Christmas+FM&logo=https%3A%2F%2Fcdn-profiles.tunein.com%2Fs117270%2Fimages%2Flogoq.png%3Ft%3D637411653890000000
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s23483/images/logoq.png?t=637826371450000000" group-title="tunein" radio="true", The Surf 94.9
-plugin://plugin.audio.tuneinradio/?path=tune&id=s23483&name=94.9+The+Surf&logo=https%3A%2F%2Fcdn-#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com%2Fs23483%2Fimages%2Flogoq.png%3Ft%3D637826371450000000" group-title="tunein" radio="true", WKZQ
+plugin://plugin.audio.tuneinradio/?path=tune&id=s23483&name=94.9+The+Surf&logo=https%3A%2F%2Fcdn-profiles.tunein.com%2Fs117270%2Fimages%2Flogoq.png%3Ft%3D637411653890000000
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com%2Fs23483%2Fimages%2Flogoq.png%3Ft%3D637826371450000000" group-title="tunein" radio="true", WKZQ
 plugin://plugin.audio.tuneinradio/?path=tune&id=s27247&name=WKZQ&logo=https%3A%2F%2Fcdn-profiles.tunein.com%2Fs27247%2Fimages%2Flogoq.jpg%3Ft%3D637049409110000000
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s30780/images/logoq.jpg?t=637332820720000000" group-title="tunein" radio="true", Tiger Radio
 plugin://plugin.audio.tuneinradio/?path=tune&id=s30780&name=WLSC+Tiger+Radio&logo=https%3A%2F%2Fcdn-profiles.tunein.com%2Fs30780%2Fimages%2Flogoq.jpg%3Ft%3D637332820720000000
