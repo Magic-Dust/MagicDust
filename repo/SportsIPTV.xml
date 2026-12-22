@@ -106,6 +106,42 @@
 </regex>
 </item>
 
+<item>
+<title>ESPN+ [COLOR=orange]asqflk[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. ESPN\+([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://sethbuaz.asqflk.com:80/get.php?username=TVANKNU7&amp;password=AGGVQB4V&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
+<title>ESPN+ [COLOR=orange]t365[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>special://home/addons/script.thecrew.artwork/resources/fanart/espn_fanart.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. ESPN\+([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://t365.in:80/get.php?username=0976265177&amp;password=2034078588&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
 </items>
 </channel>
 
@@ -184,6 +220,24 @@
 ]]></listrepeat>
 <expres>(?i)(?s),US - FLO([^\n]+)\n(htt[^\s]+)</expres>
 <page>http://ysift55.xyz/get.php?username=9F54C43547F0&amp;password=28EB3B5ABFD4&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
+<title>flosports [COLOR=orange]t365[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.advanced-television.com/wp-content/uploads/2025/09/FloSports-logo.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. FLO SPORTS([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://t365.in:80/get.php?username=0976265177&amp;password=2034078588&amp;type=m3u&amp;output=ts</page>
 </regex>
 </item>
 
@@ -286,6 +340,24 @@
 </regex>
 </item>
 
+<item>
+<title>Peacock [COLOR=orange]vca[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart>https://www.peacocktv.com/dam/growth/assets/gift-cards/gift-card-refresh.png</fanart>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. PEACOCK ([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://t365.in:80/get.php?username=0976265177&amp;password=2034078588&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
 </items>
 </channel>
 
@@ -322,6 +394,44 @@
 <thumbnail>https://pbs.twimg.com/profile_images/2056799866433499137/B5dxXO82_400x400.jpg</thumbnail>
 <fanart>https://github.com/tv-logo/tv-logos/blob/main/misc/media/prime-video-hz.png?raw=true</fanart>
 <items>
+
+<item>
+<title>PRIME [COLOR=orange]t365[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>PRIME Sports</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. PRIME US ([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://t365.in:80/get.php?username=0976265177&amp;password=2034078588&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
+<title>PRIME [COLOR=orange]asqflk[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>PRIME Sports</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. PRIME US ([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://sethbuaz.asqflk.com:80/get.php?username=TVANKNU7&amp;password=AGGVQB4V&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
 
 <item>
 <title>PRIME [COLOR=orange]vca[/COLOR]</title>
@@ -452,6 +562,25 @@
 ]]></listrepeat>
 <expres>(?i)(?s),US - BTN\+([^\n]+)\n(htt[^\s]+)</expres>
 <page>http://ysift55.xyz/get.php?username=9F54C43547F0&amp;password=28EB3B5ABFD4&amp;type=m3u&amp;output=ts</page>
+</regex>
+</item>
+
+<item>
+<title>BTN+ [COLOR=orange]t365[/COLOR]</title>
+<thumbnail>special://home/addons/script.thecrew.artwork/resources/media/thecrew/iptv.png</thumbnail>
+<fanart></fanart>
+<info>BTN+</info>
+<link>$doregex[makelist]</link>
+<regex>
+<name>makelist</name>
+<listrepeat><![CDATA[
+<title>[COLOR=orange][makelist.param1][/COLOR]</title>
+<thumbnail></thumbnail>
+<fanart></fanart>
+<link>[makelist.param2]</link>
+]]></listrepeat>
+<expres>(?i)(?s),US. BTN\+([^\n]+)\n(htt[^\s]+)</expres>
+<page>http://t365.in:80/get.php?username=0976265177&amp;password=2034078588&amp;type=m3u&amp;output=ts</page>
 </regex>
 </item>
 
